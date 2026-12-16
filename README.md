@@ -14,7 +14,7 @@ AI Research Engineer at Aveni · full ML lifecycle: distributed training, evalua
 
 📊 Released [encoder-decoder-vs-decoder-only](https://github.com/khalit7/encoder-decoder-vs-decoder-only): encoder-decoder vs decoder-only models on long transcripts, with the dataset, three models and two write-ups
 
-🌱 Currently going deeper on pretraining (see sudani_lm), preference optimisation and ML-systems performance
+🌱 Currently going deeper on preference optimisation, ML-systems performance and pretraining (see sudani_lm)
 
 Stack: PyTorch · Hugging Face · vLLM · FSDP / DeepSpeed · LoRA / QLoRA · DPO / GRPO · AWS · Python / C++
 
