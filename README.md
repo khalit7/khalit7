@@ -12,6 +12,8 @@ AI Research Engineer at Aveni · full ML lifecycle: distributed training, evalua
 
 🖥️ Built a dual RTX 5090 workstation so the experiments run at home ([this](https://medium.com/@khalidsulman777/i-built-my-own-dual-rtx-5090-ai-workstation-and-heres-what-renting-gpus-never-taught-me-bdbdb2c9b300) blog post describes my experience)
 
+📊 Released [encoder-decoder-vs-decoder-only](https://github.com/khalit7/encoder-decoder-vs-decoder-only): encoder-decoder vs decoder-only models on long transcripts, with the dataset, three models and two write-ups
+
 🌱 Currently going deeper on pretraining (see sudani_lm), preference optimisation and ML-systems performance
 
 Stack: PyTorch · Hugging Face · vLLM · FSDP / DeepSpeed · LoRA / QLoRA · DPO / GRPO · AWS · Python / C++
